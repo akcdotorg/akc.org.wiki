@@ -4,3 +4,4 @@ Welcome to the akc.org wiki!
 [SERVICES](services)  
 [CREDENTIALS](credentials)  
 [CONTACTS](contacts)  
+[STANDARDS](standards)

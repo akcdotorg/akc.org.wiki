@@ -20,12 +20,31 @@ The way that we're intending to expose/hide various elements at various breakpoi
   * no-small, no-medium, no-large: exclude rule from that breakpoint.
   * no-portrait, no-landscape: apply only to that orientation.
   * portrait-only, landscape-only: exclude rule from the opposite orientation.
-  * 
+
+Do **NOT** replicate the functionality of these with additional classes. If you see a need for anything else, let's discuss.
 
 # Colors
 
-stuff
+Colors are also defined in one place, and referenced from there: public_html/assets/akcorg/scss/_settings.scss
 
-# Mixins
+When coming across another color **NOT** included there, let's discuss, and we'll add as-needed.
 
-stuff
+Use colors like so, with the variable name rather than the hexadecimal value:
+
+	.open .secondary-nav {
+		background-color:$teal;
+	}
+
+Doing so allows us to update $teal in one place, rather than tracking down umpteen million instances of #01d4b4
+
+# Visibility/Hiding
+
+When wanting to ensure that something is hidden, or that something which might be hidden otherwise is not hidden, use the element-visible and element-invisible mixins:
+
+	.large-only { @include element-visible; }
+	.no-large { @include element-invisible; }
+
+
+# Available Mixins
+
+When you want to know what exactly a mixin does, search the codebase within public_html/assets/akcorg for the definition of the mixin. The same applies to questions of the usage of them: look through the codebase to see how they have been used successfully.

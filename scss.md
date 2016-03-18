@@ -73,8 +73,6 @@ A quick set of examples:
         // Add more style
     }
 
-It is not compulsory to add % sign before common-class name but it is good to name it like this to show and understand this is extendable style.
-
 # Breakpoints
 
 We're defining the breakpoints themselves in one place, and referencing from there: public_html/assets/akcorg/scss/_2-variables.scss. There are variables set there, such as $small, $small-to-medium, etc. To use breakpoints in css rules, do it like so:

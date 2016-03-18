@@ -1,0 +1,1 @@
+Go to this page https://github.com/akcdotorg/akc.org/labels and add labels

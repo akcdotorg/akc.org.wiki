@@ -1,5 +1,57 @@
 We're attempting to standardize a few behaviors in our new SCSS, to wit:
 
+# Inheritance / CASCADING
+
+The goal is to have the default appearance of a particular kind of DOM element be as-close-as-possible to the most common use of that kind of DOM element. Classes, pages, and context can be used to refine the appearance for specific uses, but the goal remains that, in the absence of other context, a naked < p > tag would appear with the most-commonly desired appearance -- presumably in the case of a < p > tag, we'd want it to be a paragraph in a story.
+
+A quick set of examples:
+
+		p {
+			// Naked p tag, default appearance
+			&.myclass {
+				// p class="myclass" appearance
+			}
+		}
+		#akcorg-header {
+			p {
+				// Appearance of p within the <div id="akcorg-header">
+				&.myclass {
+					// p class="myclass" appearance within the <div id="akcorg-header">
+				}
+			}
+		}
+		body.embeds_media_list {
+			p {
+				// Appearance of p on a page generated from the embeds_media_list template
+			}
+			#akcorg-header {
+				p {
+					// Appearance of p within the <div id="akcorg-header"> on a page generated from the embeds_media_list template
+					&.myclass {
+						// p class="myclass" appearance within the <div id="akcorg-header"> on a page generated from the embeds_media_list template
+					}
+				}
+			}
+		}
+		@media #{$large} {
+			p {
+				// Appearance of p in the large breakpoint
+			}
+			body.embeds_media_list {
+				p {
+					// Appearance of p on a page generated from the embeds_media_list template, in the large breakpoint
+				}
+				#akcorg-header {
+					p {
+						// Appearance of p within the <div id="akcorg-header"> on a page generated from the embeds_media_list template, in the large breakpoint
+						&.myclass {
+							// p class="myclass" appearance within the <div id="akcorg-header"> on a page generated from the embeds_media_list template, in the large breakpoint
+						}
+					}
+				}
+			}
+		}
+
 # Breakpoints
 
 We're defining the breakpoints themselves in one place, and referencing from there: public_html/assets/akcorg/scss/_2-variables.scss. There are variables set there, such as $small, $small-to-medium, etc. To use breakpoints in css rules, do it like so:

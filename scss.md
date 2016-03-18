@@ -54,23 +54,24 @@ A quick set of examples:
 
 # Extend SCSS
 
-We should practice to use of @extend as much as possible. Here is how its done.
+We should practice to use of @extend as much as possible. 
+A quick set of examples:
 
-`%media-social-btn {
-    ul.social {
-        // Common-style
+    %media-social-btn {
+        ul.social {
+            // Common-style
+       }
     }
-}
 
-.class-a {
-    @extend %media-social-btn;
-    // Add more style
-}
+    .class-a {
+        @extend %media-social-btn;
+        // Add more style
+    }
 
-.class-b {
-    @extend %media-social-btn;
-    // Add more style
-}`
+    .class-b {
+        @extend %media-social-btn;
+        // Add more style
+    }
 
 It is not compulsory to add % sign before common-class name but it is good to name it like this to show and understand this is extendable style.
 

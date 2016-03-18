@@ -5,3 +5,4 @@ Welcome to the akc.org wiki!
 [CREDENTIALS](credentials)  
 [CONTACTS](contacts)  
 [STANDARDS](standards)
+[SETUP](setup)

@@ -15,7 +15,7 @@ Follow instructions here: http://wylbur.us/2014-09-10-ruby-sass-and-compass-in-u
   * cd /var/www/akc-org/public_html/assets/akcorg/
   * bundle exec compass watch
 
-#Setup SCSS/Compass on MAC
+#Setup Compass on MAC step by step
 
 1. Install Bower
     * sudo npm install -g bower grunt-cli 

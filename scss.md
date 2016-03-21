@@ -1,5 +1,17 @@
 We're attempting to standardize a few behaviors in our new SCSS, to wit:
 
+# Output File structure
+
+The final css will be split into the following 3 files, used to build separation between use-cases:
+
+* wrapper.css: contains styles for the page-wrapper, especially the header and footer.
+* normalize.css: contains styles to normalize browser behaviors across different browsers and browser versions.
+* screen.css: general styles for akc.org.
+
+# Source File structure
+
+
+
 # Inheritance / CASCADING
 
 The goal is to have the default appearance of a particular kind of DOM element be as-close-as-possible to the most common use of that kind of DOM element. Classes, pages, and context can be used to refine the appearance for specific uses, but the goal remains that, in the absence of other context, a naked < p > tag would appear with the most-commonly desired appearance -- presumably in the case of a < p > tag, we'd want it to be a paragraph in a story.

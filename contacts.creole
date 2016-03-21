@@ -5,7 +5,7 @@
 | Kyle Bertelsen| Technical Lead | kjb2@akc.org | 240-246-5198 | 212-696-8362 | 848 Madison St., #3R, Brooklyn NY 11221 | 05/25 | kjb.akc.org@gmail.com |
 | Shailesh Thanki | Developer | shailesh.thanki@akc.org | 732-332-8184 | office | 131 St Pauls Av, Jersey City NJ 07306 | 11/20 | thankisk@gmail.com |
 | Toshan Reebye | Developer | toshan@tealriver.com | mobile | office | address | birthday | google apps email |
-| Simon Paulenoff | title | email | mobile | office | address | birthday | google apps email |
+| Simon Paulenoff | title | sip@akc.org | 914-447-8656 | office | address | birthday | google apps email |
 | Steve Pessah | title | email | mobile | office | address | birthday | google apps email |
 | Elie Orgel | title | email | mobile | office | address | birthday | google apps email |
 | name | title | email | mobile | office | address | birthday | google apps email |

@@ -18,35 +18,35 @@ Follow instructions here: http://wylbur.us/2014-09-10-ruby-sass-and-compass-in-u
 #Setup SCSS/Compass on MAC
 
 1. Install Bower
-    sudo npm install -g bower grunt-cli 
+    * sudo npm install -g bower grunt-cli 
 
 2. Install Foundation
-    sudo gem install foundation
+    * sudo gem install foundation
 
 3. Install Homebrew
-    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+    * /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 4. Run update if needed.
-    brew update
+    * brew update
 
 5. Install RBENV
-    brew install rbenv
+    * brew install rbenv
 
 6. Install Ruby versions(list all available versions)
-    rbenv install -l
-    rbenv install <version> Example: 2.0.0-p247
+    * rbenv install -l
+    * rbenv install <version> Example: 2.0.0-p247
 
 7. Install Compass
-    sudo gem install compass
+    * sudo gem install compass
 
 Install Bundler, do sudo if permission error
-    gem install bundler
+    * gem install bundler
 
 Install missing bundles
-    bundle install
+    * bundle install
 
 Run compass
-    bundle exec compass watch
+    * bundle exec compass watch
 
 Reference Links:
 1. http://foundation.zurb.com/sites/docs/v/5.5.3/sass.html

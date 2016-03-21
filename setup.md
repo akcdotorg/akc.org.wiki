@@ -39,13 +39,13 @@ Follow instructions here: http://wylbur.us/2014-09-10-ruby-sass-and-compass-in-u
 7. Install Compass
     * sudo gem install compass
 
-Install Bundler, do sudo if permission error
+8. Install Bundler, do sudo if permission error
     * gem install bundler
 
-Install missing bundles
+9. Install missing bundles
     * bundle install
 
-Run compass
+10. Run compass
     * bundle exec compass watch
 
 Reference Links:

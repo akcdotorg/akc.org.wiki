@@ -48,7 +48,7 @@ Follow instructions here: http://wylbur.us/2014-09-10-ruby-sass-and-compass-in-u
 10. Run compass
     * bundle exec compass watch
 
-Reference Links:
+11. Reference Links:
     * http://foundation.zurb.com/sites/docs/v/5.5.3/sass.html
     * https://github.com/rbenv/rbenv
     * http://brew.sh/
